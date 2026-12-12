@@ -1,8 +1,8 @@
 // Pokemon Ultimate Service Worker v12
 // Two-layer cache: shell (always fast) + pokemon data (cache as you play)
 
-var SHELL_CACHE = 'poke-shell-v14';
-var POKE_CACHE  = 'poke-data-v14';
+var SHELL_CACHE = 'poke-shell-v16';
+var POKE_CACHE  = 'poke-data-v16';
 
 var SHELL_URLS = [
   '/Pokemon-Ultimate/',
